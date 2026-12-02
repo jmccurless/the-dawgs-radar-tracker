@@ -78,3 +78,6 @@ i2cdetect -y 1
 - **3-Target Maximum:** The system can track up to 3 people at the same time. That's a hard limit of the HLK-LD2450 sensor, so anyone beyond that won't show up.
 - **Stationary Timeout:** If someone stands completely still for too long, the radar stops picking them up and they'll disappear from the display until they move again.
 - **No Height Detection:** Because the sensor only tracks 2D position and movement, it can't tell vertical height changes (which is why we dropped crawling and falling).
+
+## Documentation Notes
+- This README was created with the assistance of Gemini
